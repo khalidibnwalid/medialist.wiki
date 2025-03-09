@@ -3,3 +3,4 @@
 ![screenshot of lists](https://github.com/user-attachments/assets/68db0602-1685-48e2-b487-853a2db36850)
 ![fields](https://github.com/user-attachments/assets/7c99829e-ce03-4c2b-baa9-7d5579a39c4f)
 ![2headers](https://github.com/user-attachments/assets/f6688787-cfe7-4d10-b35b-1f69329e1703)
+![screenshot cropped](https://github.com/user-attachments/assets/00f90e7c-152a-49b7-bd1d-4d374311a3bc)
